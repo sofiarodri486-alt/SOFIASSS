@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>LUXE BEAUTY | Maquillaje Minimalista</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- CSS Separado -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-feather-alt"></i>
+                <span>LUXE BEAUTY</span>
+            </div>
+            <div class="header-actions">
+                <button id="darkModeToggle" class="icon-btn" aria-label="Modo nocturno">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="cartBtn" class="icon-btn cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cartCount" class="cart-badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION minimalista -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Maquillaje <span>esencial</span></h1>
+            <p>Marcas icónicas: MAC, Maybelline, Rare Beauty, NARS. Estilo limpio, pigmentación perfecta.</p>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS GALLERY -->
+    <main class="container">
+        <div class="section-title">
+            <h2>Colección Destacada</h2>
+            <p>Fórmulas profesionales y acabados impecables</p>
+        </div>
+        <div class="products-grid" id="productsGrid">
+            <!-- Los productos se renderizan desde JavaScript -->
+        </div>
+    </main>
+
+    <!-- CARRITO LATERAL (OFFCANVAS) -->
+    <div id="cartOverlay" class="cart-overlay"></div>
+    <div id="cartSidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Tu Pedido</h3>
+            <button id="closeCartBtn" class="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="cartItemsContainer" class="cart-items">
+            <!-- items dinámicos -->
+            <div class="empty-cart-msg">🛍️ Aún no agregaste productos.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalPrice">$0.00</span>
+            </div>
+            <button id="checkoutBtn" class="btn-primary btn-full">Finalizar compra <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICACIÓN -->
+    <div id="toastMsg" class="toast-message">Producto agregado</div>
+
+    <!-- JS Separado -->
+    <script src="script.js"></script>
+</body>
+</html>
